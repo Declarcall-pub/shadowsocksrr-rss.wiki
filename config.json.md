@@ -35,7 +35,7 @@
 | black_hostname_list | hostname black list | DNS黑名单 |
 
 
-其中各protocol与obfs介绍参见：[混淆插件说明](https://github.com/breakwa11/shadowsocks-rss/wiki/obfs)
+其中各protocol与obfs介绍参见：[混淆插件说明](https://github.com/Declarcall-pub/shadowsocksrr-rss/wiki/obfs)
 
 注：客户端的protocol和obfs配置必须与服务端的一致，除非服务端配置为兼容插件。
 
